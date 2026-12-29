@@ -60,9 +60,8 @@ void Checker::send_goal_total_sum(float goal_sum)
 }
 
 void Checker::get_arithmetic_action_goal(
-  std::shared_future<GoalHandleArithmeticChecker::SharedPtr> future)
+  const GoalHandleArithmeticChecker::SharedPtr & goal_handle)
 {
-  auto goal_handle = future.get();
   if (!goal_handle) {
     RCLCPP_WARN(this->get_logger(), "Action goal rejected.");
   } else {

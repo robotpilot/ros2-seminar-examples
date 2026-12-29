@@ -55,7 +55,7 @@ Calculator::Calculator(const rclcpp::NodeOptions & node_options)
 
       RCLCPP_INFO(
         this->get_logger(),
-        "Timestamp of the message: sec %ld nanosec %ld",
+        "Timestamp of the message: sec %d nanosec %u",
         msg->stamp.sec,
         msg->stamp.nanosec);
 

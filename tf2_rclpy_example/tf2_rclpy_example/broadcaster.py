@@ -123,7 +123,7 @@ def main():
             arm.move_service_server.destroy()
             arm.destroy_node()
     finally:
-        rclpy.shutdown()
+        rclpy.try_shutdown()
 
 
 if __name__ == '__main__':

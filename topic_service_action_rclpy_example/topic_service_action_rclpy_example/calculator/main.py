@@ -33,7 +33,7 @@ def main(args=None):
             calculator.arithmetic_action_server.destroy()
             calculator.destroy_node()
     finally:
-        rclpy.shutdown()
+        rclpy.try_shutdown()
 
 
 if __name__ == '__main__':
