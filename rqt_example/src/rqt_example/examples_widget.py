@@ -169,8 +169,8 @@ class ExamplesWidget(QWidget):
         self.publisher.publish(twist)
 
     def update_indicators(self):
-        self.slider_x.setValue(self.sub_velocity.linear.x * self.CMD_VEL_X_FACTOR)
-        self.dial_yaw.setValue(self.sub_velocity.angular.z * self.CMD_VEL_YAW_FACTOR)
+        self.slider_x.setValue(int(self.sub_velocity.linear.x * self.CMD_VEL_X_FACTOR))
+        self.dial_yaw.setValue(int(self.sub_velocity.angular.z * self.CMD_VEL_YAW_FACTOR))
         self.lcd_number_x.display(self.sub_velocity.linear.x)
         self.lcd_number_yaw.display(self.sub_velocity.angular.z)
 

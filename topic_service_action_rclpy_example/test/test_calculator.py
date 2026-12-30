@@ -25,7 +25,7 @@ def setup_calculator():
     try:
         yield calculator
     finally:
-        rclpy.shutdown()
+        rclpy.try_shutdown()
 
 
 def test_sum(setup_calculator):
